@@ -621,6 +621,16 @@
    "reason": "target"
   }
  ],
- "last_entry_candle": "2026-11-30T14:15:00+00:00",
- "position": null
+ "last_entry_candle": "2026-12-07T04:15:00+00:00",
+ "position": {
+  "action": "SELL",
+  "breakeven": false,
+  "entry": 3762.87699,
+  "entry_candle_time": "2026-12-07T04:15:00+00:00",
+  "entry_close_time": "2026-12-07T04:30:00+00:00",
+  "last_checked": "2026-12-07T04:15:00+00:00",
+  "risk": 11.589435188188872,
+  "stop": 3774.466425188189,
+  "target": 3745.492837217717
+ }
 }
